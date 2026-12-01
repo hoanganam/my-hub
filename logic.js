@@ -43,29 +43,29 @@
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '30/11/2026',
-      headline: 'Hôm nay (30/11): VN-Index điều chỉnh mạnh về ~1.629 điểm kéo NAV DCDS chiết khấu về ~89.569 ₫/CCQ. Vì bạn mới có 400k ở DCDS (5,2%) nên hầu như không thiệt hại mà lại được MUA GIÁ RẺ cho kỳ lương tháng 12!',
+      updatedAt: '01/12/2026',
+      headline: 'Kế hoạch nạp Tháng 12/2026: Tổng nạp 3.500.000 – 4.000.000 ₫ (trung bình cần ~3.850.000 ₫/tháng để cán đích 50tr). Rót hết vào DCDS + DCBF, ngưng mua Vàng!',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
           action: 'buy',
-          badge: 'CƠ HỘI GOM GIÁ CHIẾT KHẤU',
-          reason: 'Thị trường chung giảm mạnh giúp NAV lùi về <b>~89.569 ₫/CCQ</b> (rẻ hơn mức 92.133 ₫ đầu tháng). Bạn mới giữ <b>400k (5,2%)</b> nên rất lợi thế: kỳ lương tháng 12 rót <b>~2.150.000 ₫</b> sẽ gom được nhiều CCQ giá rẻ hơn.'
+          badge: 'NẠP ~2.150.000 ₫ THÁNG 12',
+          reason: 'NAV giảm tiếp về <b>87.123 ₫/CCQ</b> (rẻ hơn hẳn mức 92.133 ₫ tháng trước). Với ngân sách 4tr, ưu tiên nạp <b>2.150.000 ₫</b> vào DCDS (nếu nạp 3,75tr thì chia <b>2.050.000 ₫</b>).'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
           action: 'hold',
-          badge: 'TĂNG ỔN ĐỊNH · MUA ĐỀU',
-          reason: 'Bất chấp chứng khoán đỏ lửa, trái phiếu DCBF vẫn tăng đều lên <b>~30.983 – 31.000 ₫/CCQ</b> (+6,8% từ đầu năm). Tháng 12 tiếp tục nạp <b>~1.750.000 – 1.850.000 ₫</b> làm đệm an toàn.'
+          badge: 'NẠP ~1.850.000 ₫ THÁNG 12',
+          reason: 'NAV tăng lên <b>31.054 ₫/CCQ</b>. Với ngân sách 4tr, nạp <b>1.850.000 ₫</b> vào DCBF (nếu nạp 3,75tr thì chia <b>1.700.000 ₫</b>). Nhớ mở DragonX chốt số CCQ lệnh 200k hôm 19/11 nhé!'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
-          badge: 'KHÔNG MUA THÊM',
-          reason: 'Giá nhẫn 9999 SJC tăng lên mức mua vào <b>12.950.000 ₫/chỉ</b> · bán ra <b>13.400.000 ₫/chỉ</b> (đang neo đỉnh cao và chiếm <b>92,2%</b> vốn). Tiếp tục giữ vàng hiện có làm khiên chắn, ngưng mua tiền mặt.'
+          badge: 'NẠP 0 ₫ (NGƯNG MUA)',
+          reason: 'Giá nhẫn 9999 SJC mua vào <b>13.020.000 ₫/chỉ</b> · bán ra <b>13.470.000 ₫/chỉ</b> (Spread 450k/chỉ). Vàng đang chiếm <b>92,2%</b> vốn nên tháng 12 <b>không mua thêm bằng tiền mặt</b>.'
         }
       ]
     };
@@ -77,9 +77,9 @@
         unit: 'chỉ',
         targetPct: 28
       }), {
-        price: 12950000,
-        priceAsOf: '2026-11-30',
-        priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 26/11/2026 (bán ra ~13,40tr/chỉ)',
+        price: 13020000,
+        priceAsOf: '2026-12-01',
+        priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 01/12/2026 (bán ra ~13,47tr/chỉ)',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -89,9 +89,9 @@
         unit: 'CCQ',
         targetPct: 52
       }), {
-        price: 89568.86,
-        priceAsOf: '2026-11-30',
-        priceSource: 'NAV/CCQ DCDS Dragon Capital cập nhật 26/11/2026 (chiết khấu theo nhịp chỉnh VN-Index)',
+        price: 87122.86,
+        priceAsOf: '2026-12-01',
+        priceSource: 'NAV/CCQ DCDS Dragon Capital cập nhật 29/11/2026 (vùng chiết khấu sâu)',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -101,9 +101,9 @@
         unit: 'CCQ',
         targetPct: 20
       }), {
-        price: 30982.76,
-        priceAsOf: '2026-11-30',
-        priceSource: 'NAV/CCQ DCBF Dragon Capital cập nhật 26/11/2026 (tăng ổn định ~6,8% YTD)',
+        price: 31053.79,
+        priceAsOf: '2026-12-01',
+        priceSource: 'NAV/CCQ DCBF Dragon Capital cập nhật 30/11/2026 (tăng đều)',
         valueBasis: 'price'
       })
     ];
@@ -160,9 +160,9 @@
       { d: '2026-11-07', v: 6072000, c: 6072000 },
       { d: '2026-11-15', v: 7472000, c: 7472000 },
       { d: '2026-11-18', v: 7607000, c: 7672000 },
-      { d: '2026-11-22', v: 7555000, c: 7672000 }
+      { d: '2026-12-01', v: 7574000, c: 7672000 }
     ];
-    s.lastSync = '2026-11-30T11:03:42.931Z';
+    s.lastSync = '2026-12-01T10:42:00.000Z';
     return s;
   }
 
