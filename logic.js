@@ -44,28 +44,28 @@
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
       updatedAt: '01/12/2026',
-      headline: 'Kế hoạch nạp Tháng 12/2026: Tổng nạp 3.500.000 – 4.000.000 ₫ (trung bình cần ~3.850.000 ₫/tháng để cán đích 50tr). Rót hết vào DCDS + DCBF, ngưng mua Vàng!',
+      headline: 'Đã khớp +200k DCDS hôm nay (2,28 CCQ @ 87.356 đ)! Tổng vốn đạt 7.872.000 ₫. Phần còn lại Tháng 12 cần nạp thêm ~1.950k DCDS + ~1.850k DCBF.',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
           action: 'buy',
-          badge: 'NẠP ~2.150.000 ₫ THÁNG 12',
-          reason: 'NAV giảm tiếp về <b>87.123 ₫/CCQ</b> (rẻ hơn hẳn mức 92.133 ₫ tháng trước). Với ngân sách 4tr, ưu tiên nạp <b>2.150.000 ₫</b> vào DCDS (nếu nạp 3,75tr thì chia <b>2.050.000 ₫</b>).'
+          badge: 'CÒN NẠP ~1.950.000 ₫ THÁNG 12',
+          reason: 'Vừa khớp <b>200.000 ₫</b> hôm 01/12 giá <b>87.356 ₫/CCQ</b> (tổng nắm giữ <b>6,63 CCQ</b>, chiếm 7,6% vốn). Nếu ngân sách tháng 4tr, tháng 12 còn cần nạp thêm <b>~1.950.000 ₫</b> vào DCDS.'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
-          action: 'hold',
+          action: 'buy',
           badge: 'NẠP ~1.850.000 ₫ THÁNG 12',
-          reason: 'NAV tăng lên <b>31.054 ₫/CCQ</b>. Với ngân sách 4tr, nạp <b>1.850.000 ₫</b> vào DCBF (nếu nạp 3,75tr thì chia <b>1.700.000 ₫</b>). Nhớ mở DragonX chốt số CCQ lệnh 200k hôm 19/11 nhé!'
+          reason: 'Đã chốt khớp lệnh 19/11 mã <code>261117002949</code> (<b>6,45 CCQ</b> @ 30.983 đ; lệnh 2955 bị hủy). NAV hiện tại <b>31.054 ₫/CCQ</b>. Tháng 12 nạp tiếp <b>~1.850.000 ₫</b>.'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
           badge: 'NẠP 0 ₫ (NGƯNG MUA)',
-          reason: 'Giá nhẫn 9999 SJC mua vào <b>13.020.000 ₫/chỉ</b> · bán ra <b>13.470.000 ₫/chỉ</b> (Spread 450k/chỉ). Vàng đang chiếm <b>92,2%</b> vốn nên tháng 12 <b>không mua thêm bằng tiền mặt</b>.'
+          reason: 'Giá nhẫn 9999 SJC mua vào <b>13.020.000 ₫/chỉ</b> · bán ra <b>13.470.000 ₫/chỉ</b> (Spread 450k/chỉ). Vàng đang chiếm <b>89,8%</b> vốn nên tháng 12 <b>không mua thêm bằng tiền mặt</b>.'
         }
       ]
     };
@@ -89,9 +89,9 @@
         unit: 'CCQ',
         targetPct: 52
       }), {
-        price: 87122.86,
+        price: 87356.03,
         priceAsOf: '2026-12-01',
-        priceSource: 'NAV/CCQ DCDS Dragon Capital cập nhật 29/11/2026 (vùng chiết khấu sâu)',
+        priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 01/12/2026 (vùng chiết khấu sâu)',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -136,33 +136,52 @@
         note: 'Miếng vàng 0,1 chỉ mới mua'
       },
       {
-        id: 'tx_dcds_261107',
+        id: 'tx_dcds_261109',
         assetCode: 'DCDS',
-        date: '2026-11-07',
-        amount: 400000,
-        units: null,
+        date: '2026-11-09',
+        amount: 200000,
+        units: 2.18,
         status: 'done',
-        note: 'Lệnh mua đầu tiên'
+        note: 'Fmarket 261109003213 (VF-ISAVING · giá 91.646,04 đ/CCQ)'
       },
       {
-        id: 'tx_dcbf_261117',
-        assetCode: 'DCBF',
-        date: '2026-11-17',
+        id: 'tx_dcds_261113',
+        assetCode: 'DCDS',
+        date: '2026-11-13',
         amount: 200000,
-        units: null,
-        status: 'pending',
-        note: 'Mã lệnh 261117002955 (phiên khớp 19/11/2026 — chờ nhập số CCQ thực nhận)'
+        units: 2.17,
+        status: 'done',
+        note: 'Fmarket 261111004451 (Linh hoạt · giá 91.922,40 đ/CCQ)'
+      },
+      {
+        id: 'tx_dcbf_261119',
+        assetCode: 'DCBF',
+        date: '2026-11-19',
+        amount: 200000,
+        units: 6.45,
+        status: 'done',
+        note: 'Fmarket 261117002949 (Linh hoạt · giá 30.982,76 đ/CCQ; lệnh 2955 hủy)'
+      },
+      {
+        id: 'tx_dcds_261201',
+        assetCode: 'DCDS',
+        date: '2026-12-01',
+        amount: 200000,
+        units: 2.28,
+        status: 'done',
+        note: 'Fmarket 261201003153 (VF-ISAVING · giá 87.356,03 đ/CCQ)'
       }
     ];
     s.snapshots = [
       { d: '2026-10-06', v: 2860000, c: 2860000 },
       { d: '2026-11-06', v: 5672000, c: 5672000 },
-      { d: '2026-11-07', v: 6072000, c: 6072000 },
+      { d: '2026-11-09', v: 5872000, c: 5872000 },
+      { d: '2026-11-13', v: 6072000, c: 6072000 },
       { d: '2026-11-15', v: 7472000, c: 7472000 },
-      { d: '2026-11-18', v: 7607000, c: 7672000 },
-      { d: '2026-12-01', v: 7574000, c: 7672000 }
+      { d: '2026-11-19', v: 7607000, c: 7672000 },
+      { d: '2026-12-01', v: 7753467, c: 7872000 }
     ];
-    s.lastSync = '2026-12-01T10:42:00.000Z';
+    s.lastSync = '2026-12-01T19:55:00.000Z';
     return s;
   }
 
