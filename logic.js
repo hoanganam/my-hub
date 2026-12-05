@@ -43,7 +43,7 @@
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '04/12/2026',
+      updatedAt: '05/12/2026',
       headline: 'Đã khớp +200k DCDS hôm nay (2,28 CCQ @ 87.356 đ)! Tổng vốn đạt 7.872.000 ₫. Phần còn lại Tháng 12 cần nạp thêm ~1.950k DCDS + ~1.850k DCBF.',
       signals: [
         {
@@ -78,7 +78,7 @@
         targetPct: 28
       }), {
         price: 13020000,
-        priceAsOf: '2026-12-04',
+        priceAsOf: '2026-12-05',
         priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 01/12/2026 (bán ra ~13,47tr/chỉ)',
         valueBasis: 'price'
       }),
@@ -90,7 +90,7 @@
         targetPct: 52
       }), {
         price: 87356.03,
-        priceAsOf: '2026-12-04',
+        priceAsOf: '2026-12-05',
         priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 01/12/2026 (vùng chiết khấu sâu)',
         valueBasis: 'price'
       }),
@@ -102,7 +102,7 @@
         targetPct: 20
       }), {
         price: 31053.79,
-        priceAsOf: '2026-12-04',
+        priceAsOf: '2026-12-05',
         priceSource: 'NAV/CCQ DCBF Dragon Capital cập nhật 30/11/2026 (tăng đều)',
         valueBasis: 'price'
       })
@@ -181,7 +181,7 @@
       { d: '2026-11-19', v: 7607000, c: 7672000 },
       { d: '2026-12-01', v: 7753467, c: 7872000 }
     ];
-    s.lastSync = '2026-12-04T02:51:51.971Z';
+    s.lastSync = '2026-12-05T10:11:52.890Z';
     return s;
   }
 
