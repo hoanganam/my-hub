@@ -238,7 +238,7 @@
         '<div class="tx"><span class="d">' + dmyFull(t.date) + '</span>' +
         '<div style="flex:1"><div class="a">' + money(t.amount) + (t.units != null ? ' · ' + String(t.units).replace('.', ',') + ' ' + esc(a.unit) : '') + '</div>' +
         (t.note ? '<div class="n">' + esc(t.note) + '</div>' : '') + '</div>' +
-        (t.status === 'pending' ? '<span class="badge pending">Chờ khớp 19/11</span>' : '') + '</div>'
+        (t.status === 'pending' ? '<span class="badge pending">' + esc((t.note && t.note.match(/khớp[^0-9]*(\d{2}\/\d{2})/)) ? 'Chờ khớp ' + t.note.match(/khớp[^0-9]*(\d{2}\/\d{2})/)[1] : 'Chờ khớp') + '</span>' : '') + '</div>'
       ).join('');
 
       return '<div class="alloc-row">' +

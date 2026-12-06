@@ -43,29 +43,29 @@
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '05/12/2026',
-      headline: 'Đã khớp +200k DCDS hôm nay (2,28 CCQ @ 87.356 đ)! Tổng vốn đạt 7.872.000 ₫. Phần còn lại Tháng 12 cần nạp thêm ~1.950k DCDS + ~1.850k DCBF.',
+      updatedAt: '06/12/2026',
+      headline: 'Đã hoàn tất chuyển tiền gói Tháng 12 (+1,9tr DCDS + 1,4tr DCBF đang chờ khớp 08/12)! Tổng vốn tích lũy vượt mốc 10tr lên 11.172.000 ₫.',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
-          action: 'buy',
-          badge: 'CÒN NẠP ~1.950.000 ₫ THÁNG 12',
-          reason: 'Vừa khớp <b>200.000 ₫</b> hôm 01/12 giá <b>87.356 ₫/CCQ</b> (tổng nắm giữ <b>6,63 CCQ</b>, chiếm 7,6% vốn). Nếu ngân sách tháng 4tr, tháng 12 còn cần nạp thêm <b>~1.950.000 ₫</b> vào DCDS.'
+          action: 'hold',
+          badge: 'ĐỦ KẾ HOẠCH T12 · CHỜ KHỚP 08/12',
+          reason: 'Đã đặt lệnh <b>1.900.000 ₫</b> lúc 10:02 (tổng tháng 12 đạt <b>2.100.000 ₫</b>). Phiên khớp <b>08/12/2026</b> quanh NAV ~86.723 ₫/CCQ. Sau 08/12 đối chiếu mail cập nhật số CCQ thực nhận.'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
-          action: 'buy',
-          badge: 'NẠP ~1.850.000 ₫ THÁNG 12',
-          reason: 'Đã chốt khớp lệnh 19/11 mã <code>261117002949</code> (<b>6,45 CCQ</b> @ 30.983 đ; lệnh 2955 bị hủy). NAV hiện tại <b>31.054 ₫/CCQ</b>. Tháng 12 nạp tiếp <b>~1.850.000 ₫</b>.'
+          action: 'hold',
+          badge: 'ĐỦ KẾ HOẠCH T12 · CHỜ KHỚP 08/12',
+          reason: 'Đã đặt lệnh <b>1.400.000 ₫</b> lúc 09:59 (đạt đủ 40% kế hoạch tháng 12). Phiên khớp <b>08/12/2026</b> quanh NAV ~31.087 ₫/CCQ. Tạm nghỉ đến kỳ lương tháng 01/2027.'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
-          badge: 'NẠP 0 ₫ (NGƯNG MUA)',
-          reason: 'Giá nhẫn 9999 SJC mua vào <b>13.020.000 ₫/chỉ</b> · bán ra <b>13.470.000 ₫/chỉ</b> (Spread 450k/chỉ). Vàng đang chiếm <b>89,8%</b> vốn nên tháng 12 <b>không mua thêm bằng tiền mặt</b>.'
+          badge: 'NẠP 0 ₫ (TỶ TRỌNG GIẢM CÒN ~63%)',
+          reason: 'Nhẫn 9999 SJC hôm nay 06/12 tăng lên <b>13.380.000 ₫</b> mua vào · <b>13.780.000 ₫/chỉ</b> bán ra (Spread 400k/chỉ). Nhờ đợt nạp 3,3tr quỹ, tỷ trọng vàng giảm mạnh từ 89,8% xuống ~63%.'
         }
       ]
     };
@@ -77,9 +77,9 @@
         unit: 'chỉ',
         targetPct: 28
       }), {
-        price: 13020000,
-        priceAsOf: '2026-12-05',
-        priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 01/12/2026 (bán ra ~13,47tr/chỉ)',
+        price: 13380000,
+        priceAsOf: '2026-12-06',
+        priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 06/12/2026 (bán ra 13,78tr/chỉ)',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -89,9 +89,9 @@
         unit: 'CCQ',
         targetPct: 52
       }), {
-        price: 87356.03,
-        priceAsOf: '2026-12-05',
-        priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 01/12/2026 (vùng chiết khấu sâu)',
+        price: 86723.43,
+        priceAsOf: '2026-12-06',
+        priceSource: 'NAV/CCQ DCDS Dragon Capital mới nhất đầu tháng 12/2026',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -101,9 +101,9 @@
         unit: 'CCQ',
         targetPct: 20
       }), {
-        price: 31053.79,
-        priceAsOf: '2026-12-05',
-        priceSource: 'NAV/CCQ DCBF Dragon Capital cập nhật 30/11/2026 (tăng đều)',
+        price: 31087.10,
+        priceAsOf: '2026-12-06',
+        priceSource: 'NAV/CCQ DCBF Dragon Capital mới nhất đầu tháng 12/2026',
         valueBasis: 'price'
       })
     ];
@@ -170,6 +170,24 @@
         units: 2.28,
         status: 'done',
         note: 'Fmarket 261201003153 (VF-ISAVING · giá 87.356,03 đ/CCQ)'
+      },
+      {
+        id: 'tx_dcbf_261206',
+        assetCode: 'DCBF',
+        date: '2026-12-06',
+        amount: 1400000,
+        units: null,
+        status: 'pending',
+        note: 'Fmarket Linh hoạt (MoMo #160466181221 lúc 09:59 — chờ khớp phiên 08/12)'
+      },
+      {
+        id: 'tx_dcds_261206',
+        assetCode: 'DCDS',
+        date: '2026-12-06',
+        amount: 1900000,
+        units: null,
+        status: 'pending',
+        note: 'Fmarket Linh hoạt (MoMo #160466702430 lúc 10:01 — chờ khớp phiên 08/12)'
       }
     ];
     s.snapshots = [
@@ -179,9 +197,10 @@
       { d: '2026-11-13', v: 6072000, c: 6072000 },
       { d: '2026-11-15', v: 7472000, c: 7472000 },
       { d: '2026-11-19', v: 7607000, c: 7672000 },
-      { d: '2026-12-01', v: 7753467, c: 7872000 }
+      { d: '2026-12-01', v: 7753467, c: 7872000 },
+      { d: '2026-12-06', v: 11085488, c: 11172000 }
     ];
-    s.lastSync = '2026-12-05T10:11:52.890Z';
+    s.lastSync = '2026-12-06T10:05:00.000Z';
     return s;
   }
 
