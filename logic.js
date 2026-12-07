@@ -43,7 +43,7 @@
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '06/12/2026',
+      updatedAt: '07/12/2026',
       headline: 'Đã hoàn tất chuyển tiền gói Tháng 12 (+1,9tr DCDS + 1,4tr DCBF đang chờ khớp 08/12)! Tổng vốn tích lũy vượt mốc 10tr lên 11.172.000 ₫.',
       signals: [
         {
@@ -78,7 +78,7 @@
         targetPct: 28
       }), {
         price: 13380000,
-        priceAsOf: '2026-12-06',
+        priceAsOf: '2026-12-07',
         priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 06/12/2026 (bán ra 13,78tr/chỉ)',
         valueBasis: 'price'
       }),
@@ -90,7 +90,7 @@
         targetPct: 52
       }), {
         price: 86723.43,
-        priceAsOf: '2026-12-06',
+        priceAsOf: '2026-12-07',
         priceSource: 'NAV/CCQ DCDS Dragon Capital mới nhất đầu tháng 12/2026',
         valueBasis: 'price'
       }),
@@ -102,7 +102,7 @@
         targetPct: 20
       }), {
         price: 31087.10,
-        priceAsOf: '2026-12-06',
+        priceAsOf: '2026-12-07',
         priceSource: 'NAV/CCQ DCBF Dragon Capital mới nhất đầu tháng 12/2026',
         valueBasis: 'price'
       })
@@ -200,7 +200,7 @@
       { d: '2026-12-01', v: 7753467, c: 7872000 },
       { d: '2026-12-06', v: 11085488, c: 11172000 }
     ];
-    s.lastSync = '2026-12-06T09:53:45.964Z';
+    s.lastSync = '2026-12-07T10:58:49.184Z';
     return s;
   }
 
