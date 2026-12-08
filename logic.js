@@ -44,28 +44,28 @@
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
       updatedAt: '08/12/2026',
-      headline: 'Đã ghi nhận +1 phân vàng mỹ nghệ Ancarat (1.425.000 ₫)! Tổng vốn tích lũy đạt 12.597.000 ₫. Tối nay (08/12) chờ khớp 1,9tr DCDS + 1,4tr DCBF.',
+      headline: 'Đã khớp xong 100% gói Tháng 12 (+21,82 CCQ DCDS @ 87.066 đ & +44,98 CCQ DCBF @ 31.124 đ)! Tổng vốn đạt 12.597.000 ₫ (0 lệnh chờ).',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
           action: 'hold',
-          badge: 'ĐỦ KẾ HOẠCH T12 · KHỚP TỐI NAY 08/12',
-          reason: 'Lệnh <b>1.900.000 ₫</b> (mã <code>261206000356</code>) khớp phiên hôm nay <b>08/12/2026</b>. Tổng tháng 12 đã đủ 2,1tr; tối nay hệ thống sẽ kiểm tra mail cập nhật số CCQ.'
+          badge: 'ĐÃ KHỚP +21,82 CCQ · ĐỦ T12',
+          reason: 'Khớp lệnh <b>1.900.000 ₫</b> (mã <code>261206000356</code>) ngày 08/12 giá <b>87.065,78 ₫/CCQ</b>. Tổng nắm giữ đạt <b>28,45 CCQ</b> (~20% vốn). Tạm nghỉ đến kỳ lương tháng 01/2027.'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
           action: 'hold',
-          badge: 'ĐỦ KẾ HOẠCH T12 · KHỚP TỐI NAY 08/12',
-          reason: 'Lệnh <b>1.400.000 ₫</b> (mã <code>261206000351</code>) khớp phiên hôm nay <b>08/12/2026</b>. Tạm nghỉ đến kỳ lương tháng 01/2027.'
+          badge: 'ĐÃ KHỚP +44,98 CCQ · ĐỦ T12',
+          reason: 'Khớp lệnh <b>1.400.000 ₫</b> (mã <code>261206000351</code>) ngày 08/12 giá <b>31.124,44 ₫/CCQ</b>. Tổng nắm giữ đạt <b>51,43 CCQ</b> (~13% vốn). Đã hoàn tất 100% kế hoạch tháng 12.'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
-          badge: 'ĐÃ THÊM 0,1 CHỈ · NGƯNG MUA TIẾP T12',
-          reason: 'Vừa thêm thẻ <b>Ancarat Merry Christmas 9999 (0,1 chỉ · 1.425.000 ₫)</b> vào sổ Binder (giá thu mua Ancarat ~1.380.000 ₫). Tỷ trọng vàng đang <b>~67%</b> (mục tiêu 28%), nên phần tiền mới vẫn dồn hết cho quỹ.'
+          badge: 'ĐỦ 8,5TR · NGƯNG MUA TIẾP',
+          reason: 'Đang nắm <b>8.497.000 ₫</b> (~67% danh mục, gồm thẻ Ancarat Merry Christmas 0,1 chỉ vừa thêm hôm nay). Từ tháng 01/2027 giữ kỷ luật dồn toàn bộ tiền mới vào DCDS + DCBF.'
         }
       ]
     };
@@ -78,7 +78,7 @@
         targetPct: 28
       }), {
         price: 13380000,
-        priceAsOf: '2026-12-07',
+        priceAsOf: '2026-12-08',
         priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 06/12/2026 (bán ra 13,78tr/chỉ)',
         valueBasis: 'price'
       }),
@@ -89,9 +89,9 @@
         unit: 'CCQ',
         targetPct: 52
       }), {
-        price: 86723.43,
-        priceAsOf: '2026-12-07',
-        priceSource: 'NAV/CCQ DCDS Dragon Capital mới nhất đầu tháng 12/2026',
+        price: 87065.78,
+        priceAsOf: '2026-12-08',
+        priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 08/12/2026',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -101,9 +101,9 @@
         unit: 'CCQ',
         targetPct: 20
       }), {
-        price: 31087.10,
-        priceAsOf: '2026-12-07',
-        priceSource: 'NAV/CCQ DCBF Dragon Capital mới nhất đầu tháng 12/2026',
+        price: 31124.44,
+        priceAsOf: '2026-12-08',
+        priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 08/12/2026',
         valueBasis: 'price'
       })
     ];
@@ -174,20 +174,20 @@
       {
         id: 'tx_dcbf_261206',
         assetCode: 'DCBF',
-        date: '2026-12-06',
+        date: '2026-12-08',
         amount: 1400000,
-        units: null,
-        status: 'pending',
-        note: 'Fmarket 261206000351 (Linh hoạt · MoMo #160466181221 — chờ khớp phiên 08/12)'
+        units: 44.98,
+        status: 'done',
+        note: 'Fmarket 261206000351 (Linh hoạt · đặt 06/12, khớp 08/12 giá 31.124,44 đ/CCQ)'
       },
       {
         id: 'tx_dcds_261206',
         assetCode: 'DCDS',
-        date: '2026-12-06',
+        date: '2026-12-08',
         amount: 1900000,
-        units: null,
-        status: 'pending',
-        note: 'Fmarket 261206000356 (Linh hoạt · MoMo #160466702430 — chờ khớp phiên 08/12)'
+        units: 21.82,
+        status: 'done',
+        note: 'Fmarket 261206000356 (Linh hoạt · đặt 06/12, khớp 08/12 giá 87.065,78 đ/CCQ)'
       },
       {
         id: 'tx_gold_261208',
@@ -208,9 +208,9 @@
       { d: '2026-11-19', v: 7607000, c: 7672000 },
       { d: '2026-12-01', v: 7753467, c: 7872000 },
       { d: '2026-12-06', v: 11085488, c: 11172000 },
-      { d: '2026-12-08', v: 12423488, c: 12597000 }
+      { d: '2026-12-08', v: 12425751, c: 12597000 }
     ];
-    s.lastSync = '2026-12-08T08:36:00.000Z';
+    s.lastSync = '2026-12-08T16:38:00.000Z';
     return s;
   }
 
