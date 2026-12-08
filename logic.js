@@ -43,29 +43,29 @@
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '07/12/2026',
-      headline: 'Đã hoàn tất chuyển tiền gói Tháng 12 (+1,9tr DCDS + 1,4tr DCBF đang chờ khớp 08/12)! Tổng vốn tích lũy vượt mốc 10tr lên 11.172.000 ₫.',
+      updatedAt: '08/12/2026',
+      headline: 'Đã ghi nhận +1 phân vàng mỹ nghệ Ancarat (1.425.000 ₫)! Tổng vốn tích lũy đạt 12.597.000 ₫. Tối nay (08/12) chờ khớp 1,9tr DCDS + 1,4tr DCBF.',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
           action: 'hold',
-          badge: 'ĐỦ KẾ HOẠCH T12 · CHỜ KHỚP 08/12',
-          reason: 'Đã đặt lệnh <b>1.900.000 ₫</b> lúc 10:02 (tổng tháng 12 đạt <b>2.100.000 ₫</b>). Phiên khớp <b>08/12/2026</b> quanh NAV ~86.723 ₫/CCQ. Sau 08/12 đối chiếu mail cập nhật số CCQ thực nhận.'
+          badge: 'ĐỦ KẾ HOẠCH T12 · KHỚP TỐI NAY 08/12',
+          reason: 'Lệnh <b>1.900.000 ₫</b> (mã <code>261206000356</code>) khớp phiên hôm nay <b>08/12/2026</b>. Tổng tháng 12 đã đủ 2,1tr; tối nay hệ thống sẽ kiểm tra mail cập nhật số CCQ.'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
           action: 'hold',
-          badge: 'ĐỦ KẾ HOẠCH T12 · CHỜ KHỚP 08/12',
-          reason: 'Đã đặt lệnh <b>1.400.000 ₫</b> lúc 09:59 (đạt đủ 40% kế hoạch tháng 12). Phiên khớp <b>08/12/2026</b> quanh NAV ~31.087 ₫/CCQ. Tạm nghỉ đến kỳ lương tháng 01/2027.'
+          badge: 'ĐỦ KẾ HOẠCH T12 · KHỚP TỐI NAY 08/12',
+          reason: 'Lệnh <b>1.400.000 ₫</b> (mã <code>261206000351</code>) khớp phiên hôm nay <b>08/12/2026</b>. Tạm nghỉ đến kỳ lương tháng 01/2027.'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
-          badge: 'NẠP 0 ₫ (TỶ TRỌNG GIẢM CÒN ~63%)',
-          reason: 'Nhẫn 9999 SJC hôm nay 06/12 tăng lên <b>13.380.000 ₫</b> mua vào · <b>13.780.000 ₫/chỉ</b> bán ra (Spread 400k/chỉ). Nhờ đợt nạp 3,3tr quỹ, tỷ trọng vàng giảm mạnh từ 89,8% xuống ~63%.'
+          badge: 'ĐÃ THÊM 0,1 CHỈ · NGƯNG MUA TIẾP T12',
+          reason: 'Vừa thêm thẻ <b>Ancarat Merry Christmas 9999 (0,1 chỉ · 1.425.000 ₫)</b> vào sổ Binder (giá thu mua Ancarat ~1.380.000 ₫). Tỷ trọng vàng đang <b>~67%</b> (mục tiêu 28%), nên phần tiền mới vẫn dồn hết cho quỹ.'
         }
       ]
     };
@@ -178,7 +178,7 @@
         amount: 1400000,
         units: null,
         status: 'pending',
-        note: 'Fmarket Linh hoạt (MoMo #160466181221 lúc 09:59 — chờ khớp phiên 08/12)'
+        note: 'Fmarket 261206000351 (Linh hoạt · MoMo #160466181221 — chờ khớp phiên 08/12)'
       },
       {
         id: 'tx_dcds_261206',
@@ -187,7 +187,16 @@
         amount: 1900000,
         units: null,
         status: 'pending',
-        note: 'Fmarket Linh hoạt (MoMo #160466702430 lúc 10:01 — chờ khớp phiên 08/12)'
+        note: 'Fmarket 261206000356 (Linh hoạt · MoMo #160466702430 — chờ khớp phiên 08/12)'
+      },
+      {
+        id: 'tx_gold_261208',
+        assetCode: 'GOLD',
+        date: '2026-12-08',
+        amount: 1425000,
+        units: 0.1,
+        status: 'done',
+        note: 'Ancarat Merry Christmas 9999 · 1 phân (0,1 chỉ · giá web 1.425.000 đ)'
       }
     ];
     s.snapshots = [
@@ -198,9 +207,10 @@
       { d: '2026-11-15', v: 7472000, c: 7472000 },
       { d: '2026-11-19', v: 7607000, c: 7672000 },
       { d: '2026-12-01', v: 7753467, c: 7872000 },
-      { d: '2026-12-06', v: 11085488, c: 11172000 }
+      { d: '2026-12-06', v: 11085488, c: 11172000 },
+      { d: '2026-12-08', v: 12423488, c: 12597000 }
     ];
-    s.lastSync = '2026-12-07T10:58:49.184Z';
+    s.lastSync = '2026-12-08T08:36:00.000Z';
     return s;
   }
 
