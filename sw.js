@@ -1,4 +1,4 @@
-const CACHE = 'my-hub-retire-v39';
+const CACHE = 'my-hub-retire-v40';
 const ASSETS = [
   './',
   './index.html',

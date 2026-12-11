@@ -43,7 +43,7 @@
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '10/12/2026',
+      updatedAt: '12/12/2026',
       headline: 'Đã khớp xong 100% gói Tháng 12 (+21,82 CCQ DCDS @ 87.066 đ & +44,98 CCQ DCBF @ 31.124 đ)! Tổng vốn đạt 12.597.000 ₫ (0 lệnh chờ).',
       signals: [
         {
@@ -78,7 +78,7 @@
         targetPct: 28
       }), {
         price: 13380000,
-        priceAsOf: '2026-12-10',
+        priceAsOf: '2026-12-12',
         priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 06/12/2026 (bán ra 13,78tr/chỉ)',
         valueBasis: 'price'
       }),
@@ -90,7 +90,7 @@
         targetPct: 52
       }), {
         price: 87065.78,
-        priceAsOf: '2026-12-10',
+        priceAsOf: '2026-12-12',
         priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 08/12/2026',
         valueBasis: 'price'
       }),
@@ -102,7 +102,7 @@
         targetPct: 20
       }), {
         price: 31124.44,
-        priceAsOf: '2026-12-10',
+        priceAsOf: '2026-12-12',
         priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 08/12/2026',
         valueBasis: 'price'
       })
@@ -210,7 +210,7 @@
       { d: '2026-12-06', v: 11085488, c: 11172000 },
       { d: '2026-12-08', v: 12425751, c: 12597000 }
     ];
-    s.lastSync = '2026-12-10T16:22:16.046Z';
+    s.lastSync = '2026-12-11T17:38:53.722Z';
     return s;
   }
 
