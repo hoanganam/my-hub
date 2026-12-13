@@ -37,35 +37,35 @@
     };
   }
 
-  // Nguồn dữ liệu chính thức trên App (được Antigravity cập nhật định kỳ & khi bạn nhắn)
+  // Sổ giao dịch và giá tham chiếu hiển thị trên My Hub.
   function initialPortfolioState() {
     const s = emptyState();
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '12/12/2026',
-      headline: 'Đã khớp xong 100% gói Tháng 12 (+21,82 CCQ DCDS @ 87.066 đ & +44,98 CCQ DCBF @ 31.124 đ)! Tổng vốn đạt 12.597.000 ₫ (0 lệnh chờ).',
+      updatedAt: '13/12/2026',
+      headline: 'Đã hoàn tất kỳ nạp tháng 12 theo sổ. Vốn đã góp 12.597.000 ₫, còn 37.403.000 ₫ đến mục tiêu. Kỳ tháng 01/2027 dự kiến chia 60% DCDS và 40% DCBF.',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
           action: 'hold',
           badge: 'ĐÃ KHỚP +21,82 CCQ · ĐỦ T12',
-          reason: 'Khớp lệnh <b>1.900.000 ₫</b> (mã <code>261206000356</code>) ngày 08/12 giá <b>87.065,78 ₫/CCQ</b>. Tổng nắm giữ đạt <b>28,45 CCQ</b> (~20% vốn). Tạm nghỉ đến kỳ lương tháng 01/2027.'
+          reason: 'Theo sổ, đang giữ <b>28,45 CCQ</b>. Dự kiến góp <b>2.250.000 ₫</b> ở kỳ tháng 01/2027 nếu ngân sách là 3.750.000 ₫.'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
           action: 'hold',
           badge: 'ĐÃ KHỚP +44,98 CCQ · ĐỦ T12',
-          reason: 'Khớp lệnh <b>1.400.000 ₫</b> (mã <code>261206000351</code>) ngày 08/12 giá <b>31.124,44 ₫/CCQ</b>. Tổng nắm giữ đạt <b>51,43 CCQ</b> (~13% vốn). Đã hoàn tất 100% kế hoạch tháng 12.'
+          reason: 'Theo sổ, đang giữ <b>51,43 CCQ</b>. Dự kiến góp <b>1.500.000 ₫</b> ở kỳ tháng 01/2027 nếu ngân sách là 3.750.000 ₫.'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
-          badge: 'ĐỦ 8,5TR · NGƯNG MUA TIẾP',
-          reason: 'Đang nắm <b>8.497.000 ₫</b> (~67% danh mục, gồm thẻ Ancarat Merry Christmas 0,1 chỉ vừa thêm hôm nay). Từ tháng 01/2027 giữ kỷ luật dồn toàn bộ tiền mới vào DCDS + DCBF.'
+          badge: 'TẠM NGƯNG MUA',
+          reason: 'Đã góp <b>8.497.000 ₫</b> vào vàng. Theo kế hoạch tháng 01/2027, toàn bộ tiền mới dành cho DCDS và DCBF.'
         }
       ]
     };
@@ -77,9 +77,9 @@
         unit: 'chỉ',
         targetPct: 28
       }), {
-        price: 13380000,
+        price: 13180000,
         priceAsOf: '2026-12-12',
-        priceSource: 'Giá mua vào vàng nhẫn 9999 SJC ngày 06/12/2026 (bán ra 13,78tr/chỉ)',
+        priceSource: 'Giá mua vào nhẫn SJC 99,99% loại 1–5 chỉ theo SJC',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -89,9 +89,9 @@
         unit: 'CCQ',
         targetPct: 52
       }), {
-        price: 87065.78,
-        priceAsOf: '2026-12-12',
-        priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 08/12/2026',
+        price: 87594.55,
+        priceAsOf: '2026-12-10',
+        priceSource: 'NAV/CCQ do Dragon Capital công bố',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -101,9 +101,9 @@
         unit: 'CCQ',
         targetPct: 20
       }), {
-        price: 31124.44,
-        priceAsOf: '2026-12-12',
-        priceSource: 'NAV/CCQ khớp lệnh Fmarket ngày 08/12/2026',
+        price: 31133.46,
+        priceAsOf: '2026-12-10',
+        priceSource: 'NAV/CCQ do Dragon Capital công bố',
         valueBasis: 'price'
       })
     ];
@@ -115,7 +115,7 @@
         amount: 2860000,
         units: null,
         status: 'done',
-        note: 'Đơn Huy Thanh 06/10 (mã 261006-HT27-251650, x3 sản phẩm)'
+        note: 'Đơn Huy Thanh 06/10 · 3 sản phẩm'
       },
       {
         id: 'tx_gold_261106',
@@ -124,7 +124,7 @@
         amount: 2812000,
         units: null,
         status: 'done',
-        note: 'Đơn Huy Thanh 06/11 (mã 261106-HT27-288684, x4 sản phẩm)'
+        note: 'Đơn Huy Thanh 06/11 · 4 sản phẩm'
       },
       {
         id: 'tx_gold_261115',
@@ -142,7 +142,7 @@
         amount: 200000,
         units: 2.18,
         status: 'done',
-        note: 'Fmarket 261109003213 (VF-ISAVING · giá 91.646,04 đ/CCQ)'
+        note: 'Fmarket · VF-ISAVING · giá 91.646,04 đ/CCQ'
       },
       {
         id: 'tx_dcds_261113',
@@ -151,7 +151,7 @@
         amount: 200000,
         units: 2.17,
         status: 'done',
-        note: 'Fmarket 261111004451 (Linh hoạt · giá 91.922,40 đ/CCQ)'
+        note: 'Fmarket · Linh hoạt · giá 91.922,40 đ/CCQ'
       },
       {
         id: 'tx_dcbf_261119',
@@ -160,7 +160,7 @@
         amount: 200000,
         units: 6.45,
         status: 'done',
-        note: 'Fmarket 261117002949 (Linh hoạt · giá 30.982,76 đ/CCQ; lệnh 2955 hủy)'
+        note: 'Fmarket · Linh hoạt · giá 30.982,76 đ/CCQ'
       },
       {
         id: 'tx_dcds_261201',
@@ -169,7 +169,7 @@
         amount: 200000,
         units: 2.28,
         status: 'done',
-        note: 'Fmarket 261201003153 (VF-ISAVING · giá 87.356,03 đ/CCQ)'
+        note: 'Fmarket · VF-ISAVING · giá 87.356,03 đ/CCQ'
       },
       {
         id: 'tx_dcbf_261206',
@@ -178,7 +178,7 @@
         amount: 1400000,
         units: 44.98,
         status: 'done',
-        note: 'Fmarket 261206000351 (Linh hoạt · đặt 06/12, khớp 08/12 giá 31.124,44 đ/CCQ)'
+        note: 'Fmarket · Linh hoạt · đặt 06/12, khớp 08/12 giá 31.124,44 đ/CCQ'
       },
       {
         id: 'tx_dcds_261206',
@@ -187,7 +187,7 @@
         amount: 1900000,
         units: 21.82,
         status: 'done',
-        note: 'Fmarket 261206000356 (Linh hoạt · đặt 06/12, khớp 08/12 giá 87.065,78 đ/CCQ)'
+        note: 'Fmarket · Linh hoạt · đặt 06/12, khớp 08/12 giá 87.065,78 đ/CCQ'
       },
       {
         id: 'tx_gold_261208',
@@ -196,7 +196,7 @@
         amount: 1425000,
         units: 0.1,
         status: 'done',
-        note: 'Ancarat Merry Christmas 9999 · 1 phân (0,1 chỉ · giá web 1.425.000 đ)'
+        note: 'Ancarat Merry Christmas 9999 · 1 phân · tạm ghi theo giá niêm yết'
       }
     ];
     s.snapshots = [
@@ -208,9 +208,10 @@
       { d: '2026-11-19', v: 7607000, c: 7672000 },
       { d: '2026-12-01', v: 7753467, c: 7872000 },
       { d: '2026-12-06', v: 11085488, c: 11172000 },
-      { d: '2026-12-08', v: 12425751, c: 12597000 }
+      { d: '2026-12-08', v: 12425751, c: 12597000 },
+      { d: '2026-12-13', v: 12401259, c: 12597000 }
     ];
-    s.lastSync = '2026-12-12T16:30:27.722Z';
+    s.lastSync = '2026-12-13T05:29:18.194Z';
     return s;
   }
 

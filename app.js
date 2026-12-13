@@ -181,10 +181,11 @@
     const el = $('#tab-overview');
     const sm = R.summarize(S);
 
-    const total = sm.totalCommittedCost;
+    const total = sm.totalValue;
     const txCount = S.transactions.length;
     const goalAmt = (S.goal && S.goal.amount > 0) ? S.goal.amount : 50000000;
-    const goalPct = Math.max(0, Math.min(100, (total / goalAmt) * 100));
+    const contributed = sm.totalCost;
+    const goalPct = Math.max(0, Math.min(100, (contributed / goalAmt) * 100));
 
     const steps = [
       { amt: 5000000, lbl: 'Khởi động' },
@@ -194,7 +195,7 @@
     ];
     let foundNext = false;
     const msHTML = steps.map((st) => {
-      const done = total >= st.amt;
+      const done = contributed >= st.amt;
       const isNext = !done && !foundNext;
       if (isNext) foundNext = true;
       return '<div class="ms ' + (done ? 'done' : isNext ? 'next' : '') + '">' +
@@ -203,9 +204,9 @@
         '<span class="ms-lbl">' + st.lbl + '</span></div>';
     }).join('');
 
-    const nextStep = steps.find((st) => total < st.amt);
+    const nextStep = steps.find((st) => contributed < st.amt);
     const cheer = nextStep
-      ? 'Chỉ còn <b class="money">' + fmt(nextStep.amt - total) + ' ₫</b> nữa là cán mốc <b>' + shortVnd(nextStep.amt) + '</b>!'
+      ? 'Cần góp thêm <b class="money">' + fmt(nextStep.amt - contributed) + ' ₫</b> để đạt mốc <b>' + shortVnd(nextStep.amt) + '</b>.'
       : 'Bạn đã chinh phục cột mốc ' + shortVnd(goalAmt) + '!';
 
     let briefHTML = '';
@@ -228,11 +229,15 @@
       const c = colorOf(a.code);
       const d = a.driftPct;
       const tag = d > 1
-        ? '<span class="pill-tag pause">KHÔNG MUA THÊM</span>'
+        ? '<span class="pill-tag pause">VƯỢT TỶ TRỌNG</span>'
         : d < -1
-          ? '<span class="pill-tag buy">NÊN MUA GOM</span>'
+          ? '<span class="pill-tag buy">DƯỚI TỶ TRỌNG</span>'
           : '<span class="pill-tag ok">ĐÚNG TỶ TRỌNG</span>';
-      const priceStr = a.price ? ('Giá/NAV: ' + fmt(a.price) + ' ₫/' + a.unit) : '';
+      const priceStr = a.price ? a.price.toLocaleString('vi-VN') + ' ₫/' + a.unit : '';
+      const priceDetail = [a.priceSource, priceStr, dmyFull(a.priceAsOf)].filter(Boolean).join(' · ');
+      const valuationNote = a.note === 'units-incomplete'
+        ? '<div class="muted small">' + a.missingUnitsCount + ' lô thiếu khối lượng đang tính theo giá vốn.</div>'
+        : '';
       const txs = S.transactions.filter((t) => t.assetCode === a.code).sort((x, y) => (x.date < y.date ? 1 : -1));
       const txList = txs.map((t) =>
         '<div class="tx"><span class="d">' + dmyFull(t.date) + '</span>' +
@@ -247,7 +252,8 @@
         '<div class="bar"><i style="width:' + Math.min(100, a.currentPct) + '%;background:' + c + '"></i>' +
         (a.targetPct > 0 ? '<b style="left:calc(' + Math.min(100, a.targetPct) + '% - 1px)"></b>' : '') + '</div>' +
         '<div style="display:flex;justify-content:space-between;align-items:center">' + tag +
-        '<span class="muted small"><b>' + money(a.committedCost) + '</b>' + (priceStr ? ' · ' + esc(priceStr) : '') + '</span></div>' +
+        '<span class="muted small">Vốn góp <b>' + money(a.cost) + '</b></span></div>' +
+        (priceStr ? '<div class="muted small">' + esc(priceDetail) + '</div>' : '') + valuationNote +
         '<details><summary>Xem ' + txs.length + ' lệnh đã giải ngân</summary>' + txList + '</details></div>';
     }).join('');
 
@@ -257,7 +263,7 @@
 
     el.innerHTML =
       '<div class="card hero">' +
-      '<div class="lbl">Tài sản tích lũy của bạn</div>' +
+      '<div class="lbl">Giá trị ước tính của danh mục</div>' +
       '<div class="big">' + money(total) + '</div>' +
       '<div class="hero-badges">' +
       '<span class="hbadge gold">' + ico('check', 'sm') + ' ' + txCount + ' lệnh kỷ luật</span>' +
@@ -268,7 +274,8 @@
       briefHTML +
 
       '<div class="card goal-card">' +
-      '<div class="goal-head"><div><div class="lbl">Hành trình Năm 1 (hạn 06/10/2027)</div><h3 style="margin:2px 0 0">Mục tiêu ' + money(goalAmt) + '</h3></div>' +
+      '<div class="goal-head"><div><div class="lbl">Vốn đã góp ' + money(contributed) +
+      (S.goal.deadline ? ' · Hạn ' + dmyFull(S.goal.deadline) : '') + '</div><h3 style="margin:2px 0 0">Mục tiêu ' + money(goalAmt) + '</h3></div>' +
       '<div class="goal-pct">' + pct(goalPct) + '</div></div>' +
       '<div class="progress"><i style="width:' + goalPct + '%"></i></div>' +
       '<div class="milestones">' + msHTML + '</div>' +
