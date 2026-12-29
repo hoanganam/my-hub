@@ -89,8 +89,8 @@
         unit: 'CCQ',
         targetPct: 52
       }), {
-        price: 82738.56,
-        priceAsOf: '2026-12-25',
+        price: 81880.04,
+        priceAsOf: '2026-12-28',
         priceSource: 'NAV/CCQ do Dragon Capital công bố',
         valueBasis: 'price'
       }),
@@ -101,8 +101,8 @@
         unit: 'CCQ',
         targetPct: 20
       }), {
-        price: 31263.67,
-        priceAsOf: '2026-12-25',
+        price: 31283.85,
+        priceAsOf: '2026-12-28',
         priceSource: 'NAV/CCQ do Dragon Capital công bố',
         valueBasis: 'price'
       })
@@ -219,9 +219,10 @@
       { d: '2026-12-23', v: 12325324, c: 12597000 },
       { d: '2026-12-24', v: 12305564, c: 12597000 },
       { d: '2026-12-25', v: 12262957, c: 12597000 },
-      { d: '2026-12-28', v: 12269803, c: 12597000 }
+      { d: '2026-12-28', v: 12269803, c: 12597000 },
+      { d: '2026-12-29', v: 12246415, c: 12597000 }
     ];
-    s.lastSync = '2026-12-28T09:21:24.883Z';
+    s.lastSync = '2026-12-29T09:06:07.314Z';
     return s;
   }
 
