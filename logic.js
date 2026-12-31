@@ -44,28 +44,28 @@
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
       updatedAt: '31/12/2026',
-      headline: 'Chốt năm 2026: Vừa khớp thêm +200k DCDS (+2,41 CCQ @ 82.961 đ)! Tổng vốn đạt 12.797.000 ₫ (còn 37.203.000 ₫ tới đích 50tr). Tháng 01/2027 tiếp tục chia 60% DCDS + 40% DCBF.',
+      headline: 'Đã chốt đủ bộ Vàng Quốc Sắc Tứ Thời (+5,34tr / 0,4 chỉ) → hoàn thành 99% chân Vàng Năm 1 (13,84tr / 14tr)! Tổng vốn đạt 18.137.000 ₫. Từ nay tới 06/10/2027 KHÓA MUA VÀNG, dồn 100% vào DCDS + DCBF.',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
           action: 'buy',
-          badge: 'KHỚP +2,41 CCQ (82.961 ₫) · NẠP ~60% T01',
-          reason: 'Chiều 31/12 vừa khớp thêm <b>200.000 ₫</b> (mã <code>261230000218</code>) giá <b>82.961,33 ₫/CCQ</b>, nâng tổng lên <b>30,86 CCQ</b>. NAV đang chiết khấu sâu, tháng 01/2027 ưu tiên ~<b>2,25 – 2,4tr</b> (nếu gói 3,75–4tr).'
+          badge: 'ƯU TIÊN ~73% TIỀN MỚI (~2,6TR/THÁNG)',
+          reason: 'Đang giữ <b>30,86 CCQ</b> (NAV <b>82.961,33 ₫</b>, chiếm 14,6% danh mục). Còn thiếu <b>23,3 triệu</b> để chạm đích 26tr; 9 kỳ còn lại ưu tiên nạp ~<b>2,6 triệu/tháng</b>.'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
           action: 'buy',
-          badge: 'LÃI ĐỀU 31.292 ₫ · NẠP ~40% T01',
-          reason: 'Đang giữ <b>51,43 CCQ</b> (NAV <b>31.292 ₫/CCQ</b>, tạm lãi +0,58%). Sang kỳ lương tháng 01/2027 tiếp tục nạp ~<b>1,5 – 1,6tr</b> làm đệm an toàn.'
+          badge: 'NẠP ĐỀU ~27% TIỀN MỚI (~950K/THÁNG)',
+          reason: 'Đang giữ <b>51,43 CCQ</b> (NAV <b>31.292 ₫</b>, lãi +0,58%). Vì chân Vàng đã xong sớm nên không cần rút DCBF cuối năm nữa; chỉ cần nạp đều ~<b>950k – 1,1tr/tháng</b> cho đủ đệm 10 triệu.'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
-          badge: 'TẠM NGƯNG MUA (ĐANG ~66%)',
-          reason: 'Vàng nhẫn SJC 9999 cuối năm hạ về <b>12.890.000 ₫</b> mua vào · <b>13.290.000 ₫/chỉ</b> bán ra (Spread 400k/chỉ). Đã có <b>8.497.000 ₫</b> vàng (~66,4%), sang tháng 01/2027 dồn toàn bộ tiền mới vào 2 quỹ.'
+          badge: 'KHÓA MUA ĐẾN 06/10/2027 (ĐỦ 99% NĂM 1)',
+          reason: 'Vừa chốt bộ <b>4 miếng Ancarat Quốc Sắc Tứ Thời (0,4 chỉ · 5.340.000 ₫ · gửi má cất hộ)</b>. Tổng Vàng đạt <b>13.837.000 ₫</b> (~76,3% vốn hiện tại) — <b>cấm mua thêm bằng tiền quỹ tới hết 06/10/2027</b>.'
         }
       ]
     };
@@ -206,6 +206,15 @@
         units: 2.41,
         status: 'done',
         note: 'Fmarket 261230000218 (Linh hoạt · đặt 30/12, khớp 31/12 giá 82.961,33 đ/CCQ)'
+      },
+      {
+        id: 'tx_gold_261231',
+        assetCode: 'GOLD',
+        date: '2026-12-31',
+        amount: 5340000,
+        units: 0.4,
+        status: 'done',
+        note: 'Ancarat Quốc Sắc Tứ Thời 9999 · x4 miếng 1 phân (1.335k/miếng · chốt chỉ tiêu vàng Năm 1)'
       }
     ];
     s.snapshots = [
@@ -231,9 +240,9 @@
       { d: '2026-12-28', v: 12269803, c: 12597000 },
       { d: '2026-12-29', v: 12246415, c: 12597000 },
       { d: '2026-12-30', v: 12272451, c: 12597000 },
-      { d: '2026-12-31', v: 12419535, c: 12797000 }
+      { d: '2026-12-31', v: 17575535, c: 18137000 }
     ];
-    s.lastSync = '2026-12-31T16:26:00.000Z';
+    s.lastSync = '2026-12-31T19:22:00.000Z';
     return s;
   }
 
