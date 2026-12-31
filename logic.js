@@ -43,29 +43,29 @@
     s.goal = { amount: 50000000, deadline: '2027-10-06' };
     s.monthlyContribution = 3750000;
     s.advisorBriefing = {
-      updatedAt: '13/12/2026',
-      headline: 'Đã hoàn tất kỳ nạp tháng 12 theo sổ. Vốn đã góp 12.597.000 ₫, còn 37.403.000 ₫ đến mục tiêu. Kỳ tháng 01/2027 dự kiến chia 60% DCDS và 40% DCBF.',
+      updatedAt: '31/12/2026',
+      headline: 'Chốt năm 2026: Vừa khớp thêm +200k DCDS (+2,41 CCQ @ 82.961 đ)! Tổng vốn đạt 12.797.000 ₫ (còn 37.203.000 ₫ tới đích 50tr). Tháng 01/2027 tiếp tục chia 60% DCDS + 40% DCBF.',
       signals: [
         {
           code: 'DCDS',
           name: 'Quỹ cổ phiếu DCDS',
-          action: 'hold',
-          badge: 'ĐÃ KHỚP +21,82 CCQ · ĐỦ T12',
-          reason: 'Theo sổ, đang giữ <b>28,45 CCQ</b>. Dự kiến góp <b>2.250.000 ₫</b> ở kỳ tháng 01/2027 nếu ngân sách là 3.750.000 ₫.'
+          action: 'buy',
+          badge: 'KHỚP +2,41 CCQ (82.961 ₫) · NẠP ~60% T01',
+          reason: 'Chiều 31/12 vừa khớp thêm <b>200.000 ₫</b> (mã <code>261230000218</code>) giá <b>82.961,33 ₫/CCQ</b>, nâng tổng lên <b>30,86 CCQ</b>. NAV đang chiết khấu sâu, tháng 01/2027 ưu tiên ~<b>2,25 – 2,4tr</b> (nếu gói 3,75–4tr).'
         },
         {
           code: 'DCBF',
           name: 'Quỹ trái phiếu DCBF',
-          action: 'hold',
-          badge: 'ĐÃ KHỚP +44,98 CCQ · ĐỦ T12',
-          reason: 'Theo sổ, đang giữ <b>51,43 CCQ</b>. Dự kiến góp <b>1.500.000 ₫</b> ở kỳ tháng 01/2027 nếu ngân sách là 3.750.000 ₫.'
+          action: 'buy',
+          badge: 'LÃI ĐỀU 31.292 ₫ · NẠP ~40% T01',
+          reason: 'Đang giữ <b>51,43 CCQ</b> (NAV <b>31.292 ₫/CCQ</b>, tạm lãi +0,58%). Sang kỳ lương tháng 01/2027 tiếp tục nạp ~<b>1,5 – 1,6tr</b> làm đệm an toàn.'
         },
         {
           code: 'GOLD',
           name: 'Vàng 24K / Nhẫn 9999',
           action: 'stop',
-          badge: 'TẠM NGƯNG MUA',
-          reason: 'Đã góp <b>8.497.000 ₫</b> vào vàng. Theo kế hoạch tháng 01/2027, toàn bộ tiền mới dành cho DCDS và DCBF.'
+          badge: 'TẠM NGƯNG MUA (ĐANG ~66%)',
+          reason: 'Vàng nhẫn SJC 9999 cuối năm hạ về <b>12.890.000 ₫</b> mua vào · <b>13.290.000 ₫/chỉ</b> bán ra (Spread 400k/chỉ). Đã có <b>8.497.000 ₫</b> vàng (~66,4%), sang tháng 01/2027 dồn toàn bộ tiền mới vào 2 quỹ.'
         }
       ]
     };
@@ -77,9 +77,9 @@
         unit: 'chỉ',
         targetPct: 28
       }), {
-        price: 13180000,
-        priceAsOf: '2026-12-12',
-        priceSource: 'Giá mua vào nhẫn SJC 99,99% loại 1–5 chỉ theo SJC',
+        price: 12890000,
+        priceAsOf: '2026-12-31',
+        priceSource: 'Giá mua vào vàng nhẫn SJC 9999 cuối phiên 31/12/2026 (bán ra 13,29tr/chỉ)',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -89,9 +89,9 @@
         unit: 'CCQ',
         targetPct: 52
       }), {
-        price: 82780.42,
-        priceAsOf: '2026-12-29',
-        priceSource: 'NAV/CCQ do Dragon Capital công bố',
+        price: 82961.33,
+        priceAsOf: '2026-12-31',
+        priceSource: 'NAV/CCQ khớp lệnh Fmarket chiều 31/12/2026',
         valueBasis: 'price'
       }),
       Object.assign(makeAsset({
@@ -102,8 +102,8 @@
         targetPct: 20
       }), {
         price: 31292,
-        priceAsOf: '2026-12-29',
-        priceSource: 'NAV/CCQ do Dragon Capital công bố',
+        priceAsOf: '2026-12-31',
+        priceSource: 'NAV/CCQ DCBF Dragon Capital phiên gần nhất cuối T12/2026',
         valueBasis: 'price'
       })
     ];
@@ -197,6 +197,15 @@
         units: 0.1,
         status: 'done',
         note: 'Ancarat Merry Christmas 9999 · 1 phân · tạm ghi theo giá niêm yết'
+      },
+      {
+        id: 'tx_dcds_261231',
+        assetCode: 'DCDS',
+        date: '2026-12-31',
+        amount: 200000,
+        units: 2.41,
+        status: 'done',
+        note: 'Fmarket 261230000218 (Linh hoạt · đặt 30/12, khớp 31/12 giá 82.961,33 đ/CCQ)'
       }
     ];
     s.snapshots = [
@@ -221,9 +230,10 @@
       { d: '2026-12-25', v: 12262957, c: 12597000 },
       { d: '2026-12-28', v: 12269803, c: 12597000 },
       { d: '2026-12-29', v: 12246415, c: 12597000 },
-      { d: '2026-12-30', v: 12272451, c: 12597000 }
+      { d: '2026-12-30', v: 12272451, c: 12597000 },
+      { d: '2026-12-31', v: 12419535, c: 12797000 }
     ];
-    s.lastSync = '2026-12-30T08:58:44.168Z';
+    s.lastSync = '2026-12-31T16:26:00.000Z';
     return s;
   }
 
